@@ -1,4 +1,22 @@
-# Sakan — location de logements, une nuit ne se loue qu'une fois
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="vitrine-location" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Location de logements : une nuit ne se loue qu'une fois, la base refuse les doubles réservations.</b></p>
+
+<p align="center">
+  <a href="https://sakan-location.netlify.app"><img alt="démo: en ligne" src="https://img.shields.io/badge/d%C3%A9mo-en%20ligne-b45309?style=for-the-badge&labelColor=1f2328"></a>
+  <img alt="stack: Astro + Supabase" src="https://img.shields.io/badge/stack-Astro%20%2B%20Supabase-3a4048?style=for-the-badge&labelColor=1f2328">
+</p>
+
+<p align="center">
+  <a href="#la-page-affiche-la-base-décide">La base décide</a> •
+  <a href="#lancer-en-local">Lancer en local</a> •
+  <a href="#limites-dites-franchement">Limites</a>
+</p>
 
 Démonstration du portfolio freelance (n°2 : application de location à deux espaces). **Tout est fictif** :
 logements, personnes, téléphones ; aucune réservation réelle, aucun paiement.
